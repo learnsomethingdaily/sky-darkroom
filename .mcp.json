@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sky-darkroom": {
+      "type": "http",
+      "url": "https://skydarkroom.com/mcp"
+    }
+  }
+}
