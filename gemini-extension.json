@@ -1,0 +1,10 @@
+{
+  "name": "sky-darkroom",
+  "version": "1.0.0",
+  "description": "The real night sky: what to see this month, sky objects and an astrophotography game.",
+  "mcpServers": {
+    "sky-darkroom": {
+      "httpUrl": "https://skydarkroom.com/mcp"
+    }
+  }
+}
